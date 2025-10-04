@@ -1,0 +1,10 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+article{
+    background-color: rgba(255, 221, 238, 0.867);
+}
+nav{
+    background-color: rgb(36, 36, 36);
+}

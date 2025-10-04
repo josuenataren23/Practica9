@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <title>Practica 9</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav justify-content-end">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Teoria</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Ejemplos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <article>
+        <div class="container">
+    <!-- Título -->
+    <div class="text-center mb-4">
+      <h1 class="display-5">Programación Web Front-End</h1>
+      <p class="lead">El front-end es la parte visual e interactiva de un sitio web. Involucra lenguajes como <b>HTML</b>, <b>CSS</b> y <b>JavaScript</b>, y frameworks como <b>Bootstrap</b>.</p>
+    </div>
+
+    <!-- Alerta -->
+    <div class="alert alert-info text-center" role="alert">
+      Bootstrap permite crear páginas responsivas y modernas de forma rápida.
+    </div>
+
+    <!-- Tabla -->
+    <section id="teoria" class="mb-5">
+      <h2 class="mb-3">Tecnologías del Front-End</h2>
+      <table class="table table-striped table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Tecnología</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Descripción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">1</th>
+            <td>HTML</td>
+            <td>Lenguaje de marcado</td>
+            <td>Estructura el contenido de la página web.</td>
+          </tr>
+          <tr>
+            <th scope="row">2</th>
+            <td>CSS</td>
+            <td>Lenguaje de estilos</td>
+            <td>Define la apariencia y el diseño visual del sitio.</td>
+          </tr>
+          <tr>
+            <th scope="row">3</th>
+            <td>JavaScript</td>
+            <td>Lenguaje de programación</td>
+            <td>Añade interactividad y dinamismo a la página.</td>
+          </tr>
+          <tr>
+            <th scope="row">4</th>
+            <td>Bootstrap</td>
+            <td>Framework CSS</td>
+            <td>Facilita el diseño responsivo con componentes predefinidos.</td>
+          </tr>
+          <tr>
+            <th scope="row">5</th>
+            <td>React</td>
+            <td>Biblioteca JavaScript</td>
+            <td>Permite construir interfaces dinámicas basadas en componentes.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Cards -->
+    <section id="ejemplos" class="mb-5">
+      <h2 class="mb-3">Áreas de Estudio Relacionadas</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/HTML5.png" class="card-img-top" alt="HTML">
+            <div class="card-body">
+              <h5 class="card-title">HTML</h5>
+              <p class="card-text">Es el lenguaje base de toda página web, define la estructura del contenido.</p>
+              <a href="#" class="btn btn-primary">Aprender HTML</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/css3.png" class="card-img-top" alt="CSS">
+            <div class="card-body">
+              <h5 class="card-title">CSS</h5>
+              <p class="card-text">Controla el diseño visual, colores, fuentes y layouts de un sitio web.</p>
+              <a href="#" class="btn btn-success">Aprender CSS</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="img/javascript.png" class="card-img-top" alt="JavaScript">
+            <div class="card-body">
+              <h5 class="card-title">JavaScript</h5>
+              <p class="card-text">Da vida a la página web, permitiendo interactividad y dinamismo.</p>
+              <a href="#" class="btn btn-warning">Aprender JavaScript</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multimedia -->
+    <section id="multimedia" class="mb-5">
+      <h2 class="mb-3">Video Explicativo</h2>
+      <div class="ratio ratio-16x9 mb-3">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/M93eOMiVtiw?si=MTg3jn98FK3QlWoD"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    </article>
+    <footer class="bg-primary text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>UBICACIÓN</h5>
+                    <p>Tonayork, Chiapas</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>CONTACTO</h5>
+                    <p>josue.nataren23@unach.mx</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
